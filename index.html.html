@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Welcome Bonus - U9Play</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: 'Arial', sans-serif;
+      background: url('REWARDSRM5TEST2.jpg') no-repeat center center fixed;
+      background-size: cover;
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+    }
+
+    .overlay {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background-color: rgba(0,0,0,0.6);
+      z-index: 1;
+    }
+
+    .container {
+      position: relative;
+      z-index: 2;
+      max-width: 600px;
+      width: 90%;
+      padding: 30px 20px 50px;
+      color: #fff;
+    }
+
+    h1 {
+      font-size: 32px;
+      color: #f1c40f;
+      text-shadow: 1px 1px 4px #000;
+    }
+
+    p {
+      font-size: 18px;
+      margin-top: 15px;
+      text-shadow: 1px 1px 3px #000;
+    }
+
+    .cta-button {
+      margin-top: 30px;
+      padding: 15px 30px;
+      font-size: 20px;
+      background-color: #e74c3c;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      box-shadow: 0 0 10px #e74c3c80;
+      animation: pulse 2s infinite;
+      transition: background 0.3s ease;
+    }
+
+    .cta-button:hover {
+      background-color: #c0392b;
+    }
+
+    @keyframes pulse {
+      0% { box-shadow: 0 0 10px #e74c3c80; }
+      50% { box-shadow: 0 0 20px #e74c3c; }
+      100% { box-shadow: 0 0 10px #e74c3c80; }
+    }
+
+    /* Language Dropdown Styles */
+    .lang-dropdown {
+      position: absolute;
+      top: 15px;
+      right: 20px;
+      user-select: none;
+      z-index: 3;
+    }
+
+    .dropdown-toggle {
+      background: rgba(255, 255, 255, 0.1);
+      color: #fff;
+      border: 1px solid #fff;
+      padding: 6px 12px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: background 0.3s;
+    }
+
+    .dropdown-toggle:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .dropdown-menu {
+      position: absolute;
+      right: 0;
+      top: 40px;
+      background: rgba(0, 0, 0, 0.8);
+      border: 1px solid #fff;
+      border-radius: 5px;
+      overflow: hidden;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(-10px);
+      transition: all 0.3s ease;
+      width: 150px;
+      box-shadow: 0 0 10px #000;
+    }
+
+    .dropdown-menu.show {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .dropdown-menu div {
+      padding: 10px 15px;
+      color: #fff;
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: background 0.3s;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .dropdown-menu div:hover {
+      background: #ffcc00;
+      color: #000;
+    }
+
+    .terms {
+      font-size: 0.85rem;
+      color: #cccccc;
+      margin-top: 25px;
+      line-height: 1.4;
+      max-width: 500px;
+      margin-left: auto;
+      margin-right: auto;
+      text-shadow: 1px 1px 3px #000;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 24px;
+      }
+      p {
+        font-size: 16px;
+      }
+      .cta-button {
+        padding: 12px 24px;
+        font-size: 18px;
+      }
+      .dropdown-toggle {
+        font-size: 0.8rem;
+        padding: 5px 10px;
+      }
+      .dropdown-menu div {
+        font-size: 0.8rem;
+      }
+      .terms {
+        font-size: 0.75rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="overlay"></div>
+
+  <div class="lang-dropdown">
+    <div class="dropdown-toggle" onclick="toggleDropdown()">🌐 Language</div>
+    <div class="dropdown-menu" id="langMenu">
+      <div onclick="switchLang('en')">🇬🇧 English</div>
+      <div onclick="switchLang('ms')">🇲🇾 Bahasa Melayu</div>
+    </div>
+  </div>
+
+  <div class="container">
+    <h1 id="title">🎰 U9Play Exclusive Welcome Bonus</h1>
+    <p id="message">Get <strong>RM5 INSTANT BONUS</strong> on your first registration!</p>
+    <p id="extra">Play slots, live casino, 4D, sports betting & more.</p>
+    <button class="cta-button" id="button" onclick="window.location.href='https://u9play2.com/R=917E88'">
+      🎉 Claim Your Bonus Now 🎉
+    </button>
+    <div class="terms" id="terms">
+      *Terms & Conditions apply. Bonus valid for first-time registrants only.<br>
+      Abuse or misuse of the system may result in forfeiture of rewards.
+    </div>
+  </div>
+
+  <script>
+    function toggleDropdown() {
+      const menu = document.getElementById('langMenu');
+      menu.classList.toggle('show');
+    }
+
+    function switchLang(lang) {
+      const menu = document.getElementById('langMenu');
+      menu.classList.remove('show');
+
+      if (lang === 'ms') {
+        document.getElementById("title").textContent = "🎰 U9Play Eksklusif Bonus Selamat Datang";
+        document.getElementById("message").innerHTML = "Dapatkan <strong>BONUS SEGERA RM5</strong> untuk pendaftaran pertama anda!";
+        document.getElementById("extra").textContent = "Main slot, kasino langsung, 4D, pertaruhan sukan & banyak lagi.";
+        document.getElementById("button").textContent = "🎉 Tuntut Bonus Anda Sekarang 🎉";
+        document.getElementById("terms").innerHTML = "*Terma & Syarat dikenakan. Bonus sah untuk pendaftaran kali pertama sahaja.<br>Penyalahgunaan sistem boleh menyebabkan kehilangan ganjaran.";
+      } else {
+        document.getElementById("title").textContent = "🎰 U9Play Exclusive Welcome Bonus";
+        document.getElementById("message").innerHTML = "Get <strong>RM5 INSTANT BONUS</strong> on your first registration!";
+        document.getElementById("extra").textContent = "Play slots, live casino, 4D, sports betting & more.";
+        document.getElementById("button").textContent = "🎉 Claim Your Bonus Now 🎉";
+        document.getElementById("terms").innerHTML = "*Terms & Conditions apply. Bonus valid for first-time registrants only.<br>Abuse or misuse of the system may result in forfeiture of rewards.";
+      }
+    }
+
+    // Close dropdown if clicking outside
+    window.onclick = function(event) {
+      if (!event.target.matches('.dropdown-toggle')) {
+        const dropdowns = document.getElementsByClassName('dropdown-menu');
+        for (let i = 0; i < dropdowns.length; i++) {
+          if (dropdowns[i].classList.contains('show')) {
+            dropdowns[i].classList.remove('show');
+          }
+        }
+      }
+    };
+  </script>
+
+</body>
+</html>
